@@ -34,7 +34,7 @@ Rendered and visually inspected, with computed geometry:
 
 ## Concision pass
 
-- Mechanics narrative reduced from 18,296 to 8,875 words (51.5%), retaining every definition, result, condition, worked capability, figure, and audit correction.
+- Mechanics narrative reduced from 18,296 to 8,880 words (51.5%), retaining every definition, result, condition, worked capability, figure, and audit correction.
 - `python3 scripts/audit_check.py` after the pass: 0 errors, 0 warnings, 72/72 topic files, 41 SVGs.
 
 ## Audit outcome
