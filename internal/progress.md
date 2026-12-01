@@ -8,8 +8,8 @@ Updated at the end of every work session. A topic counts as done only when its f
 | --- | --- | --- |
 | 1. Initialization | shared | complete — structure, notation, SVG spec, curriculum extraction, audit tooling committed |
 | 2. Authoring — Mechanics | Mechanics Author | complete — 41 topic files and 10 SVGs on `main`; `audit_check.py` reports no Mechanics errors |
-| 2. Authoring — E&M | E&M Author | not started |
-| 3. Audit | Independent Auditor | blocked: awaiting the E&M textbook on `main` |
+| 2. Authoring — E&M | E&M Author | complete — 31 topic files and 31 SVGs on `main`; `audit_check.py` reports no E&M errors |
+| 3. Audit | Independent Auditor | ready — both textbooks on `main` |
 
 ## Extracted curriculum
 
@@ -30,10 +30,8 @@ Rendered at 1× and visually inspected, with computed geometry:
 
 ## Exact remaining tasks
 
-1. E&M Author: author `electromagnetism/8.1.md` … `electromagnetism/13.6.md`, 31 files, with figures in `assets/electromagnetism/`.
-2. Both authors: keep coverage rows at `drafted`; the auditor sets `covered` after verifying each learning objective.
-3. Auditor: run `python3 scripts/audit_check.py` to zero errors, verify every learning objective against `internal/prerequisite-graph.md`, inspect every SVG, correct defects directly, set all rows to `covered`, record findings in `internal/audit-log.md`, merge to `main`.
+1. Auditor: run `python3 scripts/audit_check.py` to zero errors, verify every learning objective against `internal/prerequisite-graph.md`, inspect every SVG, correct defects directly, set all rows to `covered`, record findings in `internal/audit-log.md`, merge to `main`.
 
 ## Blockers
 
-E&M authoring is the remaining gating work. Mechanics is ready for audit.
+None. Both textbooks are authored and merged; audit is the remaining phase.
