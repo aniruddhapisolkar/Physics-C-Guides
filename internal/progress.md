@@ -47,6 +47,10 @@ Rendered and visually inspected, with computed geometry:
 
 All 31 E&M topics were rewritten to the minimum wording that preserves each capability: 14,217 to 8,774 words (38% reduction), with every definition, equation, sign convention, limit, and coverage mapping retained. No figures changed. `scripts/audit_check.py`: 0 errors, 0 warnings. The rewrite is a wording revision, not a content change; coverage rows remain `covered`.
 
+## GitHub math fix
+
+E&M: every `<` and `>` inside math replaced with `\lt` and `\gt`, because GitHub's MathJax reported "Extra open brace or missing close brace" on raw `<` in expressions such as `U_E<0` and `i<j`. The incomplete `$d\ll$` was written out. All 31 E&M pages were loaded on GitHub after the fix: every math block rendered, zero MathJax errors. `audit_check.py`: 0 errors, 0 warnings.
+
 ## Remaining work
 
 None identified. Any future edit must rerun `scripts/audit_check.py` and re-render every changed SVG before committing.
