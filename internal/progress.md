@@ -7,9 +7,9 @@ Updated at the end of every work session. A topic counts as done only when its f
 | Phase | Owner | State |
 | --- | --- | --- |
 | 1. Initialization | shared | complete — structure, notation, SVG spec, curriculum extraction, audit tooling committed |
-| 2. Authoring — Mechanics | Mechanics Author | complete — 41 topic files and 10 SVGs on `main`; `audit_check.py` reports no Mechanics errors |
-| 2. Authoring — E&M | E&M Author | complete — 31 topic files and 31 SVGs on `main`; `audit_check.py` reports no E&M errors |
-| 3. Audit | Independent Auditor | ready — both textbooks on `main` |
+| 2. Authoring — Mechanics | Mechanics Author | complete — 41 topic files, 10 SVGs, merged |
+| 2. Authoring — E&M | E&M Author | complete — 31 topic files, 31 SVGs, merged |
+| 3. Audit | Independent Auditor | complete — 14 defects corrected, all 72 coverage rows `covered` |
 
 ## Extracted curriculum
 
@@ -19,7 +19,7 @@ Updated at the end of every work session. A topic counts as done only when its f
 
 ## Mechanics figures
 
-Rendered at 1× and visually inspected, with computed geometry:
+Rendered and visually inspected, with computed geometry:
 
 - `1.1-vector-components.svg`, `1.3-velocity-graph.svg`, `1.5-projectile.svg`
 - `2.2-fbd-incline.svg`, `2.10-circular-motion.svg`
@@ -28,10 +28,20 @@ Rendered at 1× and visually inspected, with computed geometry:
 - `6.5-rolling.svg`
 - `7.3-shm-graphs.svg`, `7.4-energy-shm.svg`
 
-## Exact remaining tasks
+## E&M figures
 
-1. Auditor: run `python3 scripts/audit_check.py` to zero errors, verify every learning objective against `internal/prerequisite-graph.md`, inspect every SVG, correct defects directly, set all rows to `covered`, record findings in `internal/audit-log.md`, merge to `main`.
+31 figures, one per topic, rendered and inspected. Corrected during audit: `8.1-coulomb-force.svg`, `8.5-flux-tilted-surface.svg`, `9.2-equipotentials-dipole.svg`, `10.4-dielectric-polarization.svg`, `12.1-bar-magnet.svg`, `12.2-circular-motion.svg`, `13.1-magnetic-flux.svg`, `13.3-loop-entering-field.svg`.
+
+## Audit outcome
+
+- `python3 scripts/audit_check.py`: 0 errors, 0 warnings, 72/72 topic files, 41 SVGs.
+- 14 defects corrected in this audit (5 content, 7 figure, 2 consistency), recorded in `internal/audit-log.md`.
+- Cross-book vector notation unified to `\mathbf`; `internal/notation.md` aligned.
+
+## Remaining work
+
+None identified. Any future edit must rerun `scripts/audit_check.py` and re-render every changed SVG before committing.
 
 ## Blockers
 
-None. Both textbooks are authored and merged; audit is the remaining phase.
+None.
