@@ -20,6 +20,8 @@ Verified:
 - All 108 learning-objective codes in both CEDs map to a listed topic; no unmatched codes.
 - Topic names and unit titles match the CED text exactly.
 
+| 5 | medium | No sufficiency test existed; covering objectives on paper does not prove the text can solve problems. | Added `internal/audit-tests.md`: 39 representative tasks across 13 units, each with the capability it demands. Content audit runs these against the authored text. |
+
 Pending: content audit of both textbooks, which cannot start until they are authored.
 
 ## Template for content findings
