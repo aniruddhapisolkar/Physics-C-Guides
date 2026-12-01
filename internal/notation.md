@@ -6,7 +6,7 @@ Fixed across both textbooks. Authors must not introduce a conflicting symbol for
 
 | Convention | Rule |
 | --- | --- |
-| Vectors | Bold italic: **v**, **F**, **r**. Magnitude of a vector is the same letter upright italic: `v = |**v**|`. |
+| Vectors | Bold: `\mathbf{v}`, `\mathbf{F}`, `\mathbf{r}`. Never `\vec`; the bold form is used in both textbooks. Magnitude of a vector is the same letter italic: $v=\lvert\mathbf{v}\rvert$. |
 | Unit vectors | `\hat{x}`, `\hat{y}`, `\hat{z}`, `\hat{r}`, `\hat{n}`, `\hat{\theta}`, `\hat{\phi}`. |
 | Components | Subscript from the axis: `v_x`, `F_y`, `E_z`; never `v1` for components. |
 | Time derivative | Dot: `\dot{x}`, `\dot{p}`, `\dot{q}`. Second derivative only in explicit form `d^2x/dt^2`. |
@@ -58,7 +58,8 @@ Fixed across both textbooks. Authors must not introduce a conflicting symbol for
 | `C`, `C_{\mathrm{eq}}` | capacitance; equivalent capacitance |
 | `\kappa` | dielectric constant |
 | `I`, `i` | current (capital `I` in circuit equations; `i` only where current is time-dependent and lowercase is clearer) |
-| `R`, `R_{\mathrm{eq}}`, `\rho_{\mathrm{res}}` | resistance; equivalent resistance; resistivity (never `\rho` alone for resistivity) |
+| `R`, `R_{\mathrm{eq}}` | resistance; equivalent resistance |
+| `\rho` | volume charge density in electrostatics; resistivity in circuit topics. The two never appear in the same topic, and each is defined where it is used. |
 | `\mathbf{B}`, `B` | magnetic field; magnitude |
 | `\mathbf{A}` | magnetic vector potential — not used |
 | `\mu` | magnetic dipole moment |
@@ -69,9 +70,10 @@ Fixed across both textbooks. Authors must not introduce a conflicting symbol for
 
 ## 4. Shared symbols that carry two meanings
 
-Only these two collisions exist and are resolved as stated:
+Only these three collisions exist and are resolved as stated:
 
 1. `k` — spring constant in Mechanics, Coulomb constant in E&M. Each textbook defines it on first use; never use `k` for both in one topic.
 2. `L` — angular momentum in Mechanics, inductance in E&M. In E&M, angular momentum is written `\mathbf{L}_{\mathrm{ang}}` if it must appear.
+3. `\rho` — volume charge density in electrostatics, resistivity in circuit topics. Defined locally; the two never share a topic.
 
 No other symbol may be reused with a different meaning across the two textbooks.
