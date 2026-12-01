@@ -51,6 +51,10 @@ All 31 E&M topics were rewritten to the minimum wording that preserves each capa
 
 E&M: every `<` and `>` inside math replaced with `\lt` and `\gt`, because GitHub's MathJax reported "Extra open brace or missing close brace" on raw `<` in expressions such as `U_E<0` and `i<j`. The incomplete `$d\ll$` was written out. All 31 E&M pages were loaded on GitHub after the fix: every math block rendered, zero MathJax errors. `audit_check.py`: 0 errors, 0 warnings.
 
+## Final polish
+
+E&M: all 153 display equations moved to GitHub's block form, with `$$` on their own lines, so they render as display math rather than inline. Percent values in RC/LR topics are written as "63.2 percent" etc., avoiding GitHub's dropped `\%`. Rechecked: 555 expressions parse; all 31 live pages render with zero MathJax errors and block display.
+
 ## Remaining work
 
 None identified. Any future edit must rerun `scripts/audit_check.py` and re-render every changed SVG before committing.
