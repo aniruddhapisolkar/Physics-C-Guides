@@ -7,7 +7,7 @@ Updated at the end of every work session. A topic counts as done only when its f
 | Phase | Owner | State |
 | --- | --- | --- |
 | 1. Initialization | shared | complete — structure, notation, SVG spec, curriculum extraction, audit tooling committed |
-| 2. Authoring — Mechanics | Mechanics Author | complete — 41 topic files, 10 SVGs, merged |
+| 2. Authoring — Mechanics | Mechanics Author | complete — 41 topic files, 10 SVGs, condensed and merged |
 | 2. Authoring — E&M | E&M Author | complete — 31 topic files, 31 SVGs, merged |
 | 3. Audit | Independent Auditor | complete — 14 defects corrected, all 72 coverage rows `covered` |
 
@@ -31,6 +31,11 @@ Rendered and visually inspected, with computed geometry:
 ## E&M figures
 
 31 figures, one per topic, rendered and inspected. Corrected during audit: `8.1-coulomb-force.svg`, `8.5-flux-tilted-surface.svg`, `9.2-equipotentials-dipole.svg`, `10.4-dielectric-polarization.svg`, `12.1-bar-magnet.svg`, `12.2-circular-motion.svg`, `13.1-magnetic-flux.svg`, `13.3-loop-entering-field.svg`.
+
+## Concision pass
+
+- Mechanics narrative reduced from 18,296 to 8,875 words (51.5%), retaining every definition, result, condition, worked capability, figure, and audit correction.
+- `python3 scripts/audit_check.py` after the pass: 0 errors, 0 warnings, 72/72 topic files, 41 SVGs.
 
 ## Audit outcome
 
