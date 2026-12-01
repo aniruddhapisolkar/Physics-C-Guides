@@ -43,6 +43,10 @@ Rendered and visually inspected, with computed geometry:
 - 14 defects corrected in this audit (5 content, 7 figure, 2 consistency), recorded in `internal/audit-log.md`.
 - Cross-book vector notation unified to `\mathbf`; `internal/notation.md` aligned.
 
+## Concision revision
+
+All 31 E&M topics were rewritten to the minimum wording that preserves each capability: 14,217 to 8,774 words (38% reduction), with every definition, equation, sign convention, limit, and coverage mapping retained. No figures changed. `scripts/audit_check.py`: 0 errors, 0 warnings. The rewrite is a wording revision, not a content change; coverage rows remain `covered`.
+
 ## Remaining work
 
 None identified. Any future edit must rerun `scripts/audit_check.py` and re-render every changed SVG before committing.
