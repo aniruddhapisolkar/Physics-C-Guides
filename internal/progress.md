@@ -36,6 +36,7 @@ Rendered and visually inspected, with computed geometry:
 
 - Mechanics narrative reduced from 18,296 to 8,880 words (51.5%), retaining every definition, result, condition, worked capability, figure, and audit correction.
 - `python3 scripts/audit_check.py` after the pass: 0 errors, 0 warnings, 72/72 topic files, 41 SVGs.
+- Final rendering pass: all display equations converted to block form, angle brackets escaped in math, percentages written as words, and all 10 figures restored and loaded on the live GitHub pages.
 
 ## Audit outcome
 
