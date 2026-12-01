@@ -39,6 +39,8 @@ BANNED = [
     (r"(?i)\bunit at a glance\b", "CED metadata"),
     (r"(?i)\btopic overview\b", "administrative heading"),
     (r"\[\^[a-z0-9-]+\]", "footnote marker"),
+    (r"\\operatorname", "unsupported macro \\operatorname; use \\mathrm"),
+    (r"\\substack|\\bm\{|\\label\{|\\eqref\{|\\tag\{|\\newcommand|\\require", "macro not supported by GitHub math"),
 ]
 
 errors = defaultdict(list)
