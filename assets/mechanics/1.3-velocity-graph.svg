@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260" role="img" aria-labelledby="t d">
+  <title id="t">Displacement as the area under a velocity-time graph</title>
+  <desc id="d">A straight velocity-time line for constant acceleration, with the region between two times shaded; the signed area of that region equals the displacement.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="axes" stroke="#A0A5AD" stroke-width="1" fill="none">
+      <line x1="60" y1="210" x2="332" y2="210" marker-end="url(#arrow-gray)"/>
+      <line x1="60" y1="210" x2="60" y2="40" marker-end="url(#arrow-gray)"/>
+    </g>
+    <g id="area" fill="#537DA6" fill-opacity="0.10" stroke="none">
+      <polygon points="120,162.3 270,93.1 270,210 120,210"/>
+    </g>
+    <g id="guides" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <line x1="120" y1="162.3" x2="120" y2="210"/>
+      <line x1="270" y1="93.1" x2="270" y2="210"/>
+    </g>
+    <g id="curve" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="60" y1="190" x2="320" y2="70"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="42" y="52" font-style="italic">v</text>
+      <text x="336" y="225" font-style="italic">t</text>
+      <text x="150" y="196">area = Δx</text>
+      <text x="112" y="228" fill="#A0A5AD">t<tspan baseline-shift="sub" font-size="9">i</tspan></text>
+      <text x="262" y="228" fill="#A0A5AD">t<tspan baseline-shift="sub" font-size="9">f</tspan></text>
+    </g>
+  </g>
+</svg>

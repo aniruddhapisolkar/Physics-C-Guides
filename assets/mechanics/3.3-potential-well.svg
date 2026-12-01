@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="270" viewBox="0 0 360 270" role="img" aria-labelledby="t d">
+  <title id="t">Turning points and equilibrium on a potential energy curve</title>
+  <desc id="d">A potential energy well with a horizontal total-energy line; motion is confined between the two crossing points x1 and x2, and the minimum at x0 is the stable equilibrium.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="axes" stroke="#A0A5AD" stroke-width="1" fill="none">
+      <line x1="70" y1="230" x2="342" y2="230" marker-end="url(#arrow-gray)"/>
+      <line x1="70" y1="230" x2="70" y2="40" marker-end="url(#arrow-gray)"/>
+    </g>
+    <g id="energy-level" stroke="#B29459" stroke-width="1.4" fill="none">
+      <line x1="90" y1="95" x2="310" y2="95"/>
+    </g>
+    <g id="turning" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <line x1="97.7" y1="95" x2="97.7" y2="230"/>
+      <line x1="302.3" y1="95" x2="302.3" y2="230"/>
+      <line x1="200" y1="210" x2="200" y2="230"/>
+    </g>
+    <g id="curve" stroke="#648D79" stroke-width="2" fill="none">
+      <polyline points="90.0,56.3 91.8,66.3 93.7,75.8 95.5,84.8 97.3,93.3 99.2,101.5 101.0,109.1 102.8,116.4 104.7,123.3 106.5,129.8 108.3,135.9 110.2,141.6 112.0,147.0 113.8,152.1 115.7,156.9 117.5,161.4 119.3,165.5 121.2,169.4 123.0,173.1 124.8,176.5 126.7,179.6 128.5,182.6 130.3,185.3 132.2,187.8 134.0,190.1 135.8,192.2 137.7,194.1 139.5,195.9 141.3,197.6 143.2,199.0 145.0,200.4 146.8,201.6 148.7,202.7 150.5,203.7 152.3,204.6 154.2,205.4 156.0,206.1 157.8,206.7 159.7,207.2 161.5,207.7 163.3,208.1 165.2,208.5 167.0,208.8 168.8,209.0 170.7,209.2 172.5,209.4 174.3,209.5 176.2,209.7 178.0,209.8 179.8,209.8 181.7,209.9 183.5,209.9 185.3,210.0 187.2,210.0 189.0,210.0 190.8,210.0 192.7,210.0 194.5,210.0 196.3,210.0 198.2,210.0 200.0,210.0 201.8,210.0 203.7,210.0 205.5,210.0 207.3,210.0 209.2,210.0 211.0,210.0 212.8,210.0 214.7,210.0 216.5,209.9 218.3,209.9 220.2,209.8 222.0,209.8 223.8,209.7 225.7,209.5 227.5,209.4 229.3,209.2 231.2,209.0 233.0,208.8 234.8,208.5 236.7,208.1 238.5,207.7 240.3,207.2 242.2,206.7 244.0,206.1 245.8,205.4 247.7,204.6 249.5,203.7 251.3,202.7 253.2,201.6 255.0,200.4 256.8,199.0 258.7,197.6 260.5,195.9 262.3,194.1 264.2,192.2 266.0,190.1 267.8,187.8 269.7,185.3 271.5,182.6 273.3,179.6 275.2,176.5 277.0,173.1 278.8,169.4 280.7,165.5 282.5,161.4 284.3,156.9 286.2,152.1 288.0,147.0 289.8,141.6 291.7,135.9 293.5,129.8 295.3,123.3 297.2,116.4 299.0,109.1 300.8,101.5 302.7,93.3 304.5,84.8 306.3,75.8 308.2,66.3 310.0,56.3"/>
+    </g>
+    <g id="points">
+      <circle cx="200" cy="210" r="3" fill="#648D79" stroke="none"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="50" y="48" font-style="italic">U</text>
+      <text x="346" y="245" font-style="italic">x</text>
+      <text x="314" y="90" fill="#B29459" font-style="italic">E</text>
+      <text x="90" y="248">x<tspan baseline-shift="sub" font-size="9">1</tspan></text>
+      <text x="296" y="248">x<tspan baseline-shift="sub" font-size="9">2</tspan></text>
+      <text x="202" y="248" fill="#648D79">x<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+    </g>
+  </g>
+</svg>

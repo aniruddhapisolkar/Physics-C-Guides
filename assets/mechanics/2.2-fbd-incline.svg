@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="240" viewBox="0 0 340 240" role="img" aria-labelledby="t d">
+  <title id="t">Free-body diagram of a block on an incline</title>
+  <desc id="d">A block on a frictionless-looking slope with weight acting vertically downward, normal force perpendicular to the surface, and static friction directed up the slope; the incline angle is marked.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="incline" stroke="#30343B" stroke-width="1.4" fill="none">
+      <line x1="30" y1="215" x2="330" y2="215"/>
+      <line x1="40" y1="215" x2="265.2" y2="85.0"/>
+    </g>
+    <g id="body" transform="rotate(-30 175.5 119.4)">
+      <rect x="162.5" y="106.4" width="26" height="26" fill="#A0A5AD" fill-opacity="0.12" stroke="#30343B" stroke-width="2"/>
+    </g>
+    <g id="forces" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="175.5" y1="119.4" x2="175.5" y2="189.4" marker-end="url(#arrow)"/>
+      <line x1="175.5" y1="119.4" x2="144.5" y2="65.8" marker-end="url(#arrow)"/>
+      <line x1="175.5" y1="119.4" x2="225.7" y2="90.4" marker-end="url(#arrow)"/>
+    </g>
+    <g id="angle" stroke="#B29459" stroke-width="1.4" fill="none">
+      <path d="M85,215 A45,45 0 0 0 79.0,192.5"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="186" y="205">mg</text>
+      <text x="130" y="56">N</text>
+      <text x="232" y="82">f<tspan baseline-shift="sub" font-size="9">s</tspan></text>
+      <text x="93" y="205">θ</text>
+    </g>
+  </g>
+</svg>

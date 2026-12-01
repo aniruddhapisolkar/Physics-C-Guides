@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="240" viewBox="0 0 340 240" role="img" aria-labelledby="t d">
+  <title id="t">Torque as force times lever arm</title>
+  <desc id="d">A force applied at a point on a rigid body, its line of action extended, and the perpendicular distance from the pivot to that line, which is the lever arm.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="rigid-body" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="80" y1="180" x2="230" y2="110"/>
+    </g>
+    <g id="action-line" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <line x1="85.1" y1="71.2" x2="321.8" y2="134.6"/>
+    </g>
+    <g id="lever-arm" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <line x1="80" y1="180" x2="107.5" y2="77.2"/>
+    </g>
+    <g id="right-angle" stroke="#A0A5AD" stroke-width="1" fill="none">
+      <polyline points="117.2,79.8 114.6,89.5 104.9,86.9"/>
+    </g>
+    <g id="force" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="230" y1="110" x2="299.6" y2="128.6" marker-end="url(#arrow)"/>
+    </g>
+    <g id="points">
+      <circle cx="80" cy="180" r="4" fill="#30343B" stroke="none"/>
+      <circle cx="230" cy="110" r="3" fill="#30343B" stroke="none"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="66" y="196">O</text>
+      <text x="150" y="132" font-style="italic">r</text>
+      <text x="303" y="132" font-style="italic">F</text>
+      <text x="70" y="118" fill="#A0A5AD">r<tspan baseline-shift="sub" font-size="9">⊥</tspan></text>
+    </g>
+  </g>
+</svg>

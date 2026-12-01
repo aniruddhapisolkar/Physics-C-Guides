@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="t d">
+  <title id="t">Projectile trajectory with velocity components</title>
+  <desc id="d">A parabolic path from launch to landing at equal heights, with the velocity at an intermediate point resolved into constant horizontal and decreasing vertical components, and the maximum height marked.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="axes" stroke="#A0A5AD" stroke-width="1" fill="none">
+      <line x1="50" y1="210" x2="342" y2="210" marker-end="url(#arrow-gray)"/>
+      <line x1="50" y1="210" x2="50" y2="40" marker-end="url(#arrow-gray)"/>
+    </g>
+    <g id="trajectory" stroke="#30343B" stroke-width="2" fill="none">
+      <path d="M50,210 Q190,-70 330,210"/>
+    </g>
+    <g id="guides" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
+      <line x1="190" y1="70" x2="190" y2="210"/>
+      <line x1="120" y1="105" x2="160" y2="105"/>
+      <line x1="160" y1="105" x2="160" y2="65"/>
+      <line x1="120" y1="105" x2="120" y2="65"/>
+      <line x1="120" y1="65" x2="160" y2="65"/>
+    </g>
+    <g id="vectors" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="120" y1="105" x2="160" y2="65" marker-end="url(#arrow)"/>
+      <line x1="120" y1="105" x2="158" y2="105" marker-end="url(#arrow)"/>
+      <line x1="120" y1="105" x2="120" y2="67" marker-end="url(#arrow)"/>
+    </g>
+    <g id="angle" stroke="#B29459" stroke-width="1.4" fill="none">
+      <path d="M88,210 A38,38 0 0 0 67.0,176.0"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="170" y="56" font-style="italic">v</text>
+      <text x="160" y="120">v<tspan baseline-shift="sub" font-size="9">x</tspan></text>
+      <text x="103" y="62">v<tspan baseline-shift="sub" font-size="9">y</tspan></text>
+      <text x="95" y="199">θ</text>
+      <text x="196" y="146">h</text>
+      <text x="36" y="50">y</text>
+      <text x="344" y="225">x</text>
+    </g>
+  </g>
+</svg>

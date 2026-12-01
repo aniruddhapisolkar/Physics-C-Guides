@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230" viewBox="0 0 360 230" role="img" aria-labelledby="t d">
+  <title id="t">Velocities of points on a rolling wheel</title>
+  <desc id="d">A wheel rolling without slipping: the center moves at v, the top moves at twice that speed, and the contact point is instantaneously at rest; rotation is clockwise for motion to the right.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
+    <marker id="arrow-amber" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#B29459"/></marker>
+    <marker id="arrow-rot" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#8276A8"/></marker>
+  </defs>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#30343B" stroke-linecap="round" stroke-linejoin="round">
+
+    <g id="ground" stroke="#30343B" stroke-width="1.4" fill="none">
+      <line x1="30" y1="180" x2="330" y2="180"/>
+    </g>
+    <g id="wheel" stroke="#30343B" stroke-width="2" fill="none">
+      <circle cx="150" cy="120" r="60"/>
+    </g>
+    <g id="radius" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4">
+      <line x1="150" y1="120" x2="150" y2="180"/>
+    </g>
+    <g id="vectors" stroke="#30343B" stroke-width="2" fill="none">
+      <line x1="150" y1="120" x2="258" y2="120" marker-end="url(#arrow)"/>
+      <line x1="150" y1="60" x2="220" y2="60" marker-end="url(#arrow)"/>
+    </g>
+    <g id="rotation" stroke="#8276A8" stroke-width="1.4" fill="none">
+      <path d="M150,82 A38,38 0 0 1 188,120" marker-end="url(#arrow-rot)"/>
+    </g>
+    <g id="points">
+      <circle cx="150" cy="120" r="3.5" fill="#30343B" stroke="none"/>
+      <circle cx="150" cy="180" r="3.5" fill="#30343B" stroke="none"/>
+    </g>
+    <g id="labels" stroke="none">
+      <text x="246" y="140" font-style="italic">v</text>
+      <text x="170" y="50" font-style="italic">2v</text>
+      <text x="126" y="80" fill="#8276A8" font-style="italic">ω</text>
+      <text x="158" y="154" fill="#A0A5AD">R</text>
+      <text x="158" y="198">v = 0</text>
+    </g>
+  </g>
+</svg>
