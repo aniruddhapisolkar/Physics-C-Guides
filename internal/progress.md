@@ -63,9 +63,3 @@ None identified. Any future edit must rerun `scripts/audit_check.py` and re-rend
 ## Blockers
 
 None.
-
-## Winter-break study revision
-
-- The study-guide revision adds a three-block route to the README, clarifies the explanations in all 72 topic files, and adds meaningful alt text to the 10 Mechanics figures.
-- The edit keeps the existing topic order, headings, equations, curriculum mappings, and image paths. Coverage rows remain unchanged and marked `covered`.
-- See the December 2 entry in [the audit log](audit-log.md) for the main physics and illustration corrections. The revision is on `study-guide-polish` for review; `main` is unchanged.
