@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="225" viewBox="0 0 340 225" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Equipotential curves around a dipole</title>
 <desc id="dsc">Dashed closed curves are lines of constant electric potential around each charge, with the perpendicular bisector at V equals zero. Solid curves are electric field lines crossing the equipotentials at right angles.</desc>
+  <rect x="0" y="0" width="340" height="225" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

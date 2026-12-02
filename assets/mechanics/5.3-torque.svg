@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="240" viewBox="0 0 340 240" role="img" aria-labelledby="t d">
   <title id="t">Torque as force times lever arm</title>
   <desc id="d">A force applied at a point on a rigid body, its line of action extended, and the perpendicular distance from the pivot to that line, which is the lever arm.</desc>
+  <rect x="0" y="0" width="340" height="240" fill="#FFFFFF" aria-hidden="true"/>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
     <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>

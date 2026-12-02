@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="195" viewBox="0 0 360 195" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Amperian loops for a straight wire and a solenoid</title>
 <desc id="dsc">A clockwise circular Amperian loop around a straight wire carrying current into the page, and a rectangular loop straddling a solenoid. The lower horizontal leg is inside the solenoid, parallel to the rightward field, and the upper horizontal leg is outside, where the ideal field vanishes. Symmetry lets the line integral reduce to B times a length.</desc>
+  <rect x="0" y="0" width="360" height="195" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

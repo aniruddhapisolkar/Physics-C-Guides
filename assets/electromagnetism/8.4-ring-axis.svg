@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="350" height="190" viewBox="0 0 350 190" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Electric field on the axis of a charged ring</title>
 <desc id="dsc">A charge element dq on a ring of radius R is at distance r from point P on the axis. The axial component of dE adds; perpendicular components cancel by symmetry.</desc>
+  <rect x="0" y="0" width="350" height="190" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

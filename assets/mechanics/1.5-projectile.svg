@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="250" viewBox="0 0 360 250" role="img" aria-labelledby="t d">
   <title id="t">Projectile trajectory with velocity components</title>
   <desc id="d">A parabolic path from launch to landing at equal heights, with the velocity at an intermediate point resolved into constant horizontal and decreasing vertical components, and the maximum height marked.</desc>
+  <rect x="0" y="0" width="360" height="250" fill="#FFFFFF" aria-hidden="true"/>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
     <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>

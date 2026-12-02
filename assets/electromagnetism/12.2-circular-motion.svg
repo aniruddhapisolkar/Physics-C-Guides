@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="330" height="230" viewBox="0 0 330 230" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Charged particle moving in a uniform magnetic field</title>
 <desc id="dsc">A positive charge moves perpendicular to a magnetic field directed into the page. The magnetic force points toward the center, producing uniform circular motion.</desc>
+  <rect x="0" y="0" width="330" height="230" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

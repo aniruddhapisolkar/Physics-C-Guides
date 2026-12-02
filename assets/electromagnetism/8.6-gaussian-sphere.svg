@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="370" height="255" viewBox="0 0 370 255" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Spherical Gaussian surfaces around a charged shell</title>
 <desc id="dsc">A positively charged spherical shell of radius R; the plus signs mark charge on the shell, not at the center. Inside a concentric Gaussian sphere with r less than R the enclosed charge is zero; outside, the field is that of a point charge at the center.</desc>
+  <rect x="0" y="0" width="370" height="255" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

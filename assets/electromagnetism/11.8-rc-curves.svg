@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="215" viewBox="0 0 320 215" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">Capacitor charge and current during charging</title>
 <desc id="dsc">Charge rises exponentially toward C epsilon while current decays exponentially from epsilon over R. At one time constant the charge is about 63 percent of its final value and the current about 37 percent of its initial value.</desc>
+  <rect x="0" y="0" width="320" height="215" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>

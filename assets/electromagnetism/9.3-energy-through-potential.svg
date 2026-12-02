@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="355" height="195" viewBox="0 0 355 195" role="img" aria-labelledby="ttl dsc">
 <title id="ttl">A positive charge accelerating through a potential difference</title>
 <desc id="dsc">A positive charge moves from the positive plate toward the negative plate, along the electric field. Potential energy decreases while kinetic energy increases; the bars show the exchange.</desc>
+  <rect x="0" y="0" width="355" height="195" fill="#FFFFFF" aria-hidden="true"/>
 <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#30343B"/></marker>
     <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#537DA6"/></marker>
