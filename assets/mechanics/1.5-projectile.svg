@@ -18,6 +18,7 @@
     </g>
     <g id="guides" stroke="#A0A5AD" stroke-width="1" stroke-dasharray="4 4" fill="none">
       <line x1="190" y1="70" x2="190" y2="210"/>
+      <line x1="50" y1="210" x2="77" y2="156"/>
       <line x1="120" y1="105" x2="160" y2="105"/>
       <line x1="160" y1="105" x2="160" y2="65"/>
       <line x1="120" y1="105" x2="120" y2="65"/>
@@ -28,17 +29,18 @@
       <line x1="120" y1="105" x2="158" y2="105" marker-end="url(#arrow)"/>
       <line x1="120" y1="105" x2="120" y2="67" marker-end="url(#arrow)"/>
     </g>
+    <circle cx="120" cy="105" r="2.8" fill="#30343B"/>
     <g id="angle" stroke="#B29459" stroke-width="1.4" fill="none">
-      <path d="M88,210 A38,38 0 0 0 67.0,176.0"/>
+      <path d="M88,210 A38,38 0 0 0 67,176"/>
     </g>
     <g id="labels" stroke="none">
-      <text x="170" y="56" font-style="italic">v</text>
+      <text x="171" y="59" font-style="italic">v</text>
       <text x="160" y="120">v<tspan baseline-shift="sub" font-size="9">x</tspan></text>
       <text x="103" y="62">v<tspan baseline-shift="sub" font-size="9">y</tspan></text>
-      <text x="95" y="199">θ</text>
+      <text x="94" y="199">θ</text>
       <text x="196" y="146">h</text>
       <text x="36" y="50">y</text>
-      <text x="344" y="225">x</text>
+      <text x="346" y="225">x</text>
     </g>
   </g>
 </svg>

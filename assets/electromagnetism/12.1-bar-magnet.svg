@@ -10,13 +10,20 @@
     <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#B29459"/></marker>
     </defs>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-<text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#A0A5AD" text-anchor="start">field lines close: N → S outside, S → N inside</text>
+<text x="12" y="20" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#30343B" text-anchor="start">field lines close: N → S outside, S → N inside</text>
 <rect x="120" y="100" width="50" height="46" fill="#30343B" fill-opacity="0.10" stroke="#30343B" stroke-width="1.5"/><rect x="170" y="100" width="50" height="46" fill="#A0A5AD" fill-opacity="0.14" stroke="#30343B" stroke-width="1.5"/><text x="145" y="128" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#30343B" text-anchor="middle">N</text><text x="195" y="128" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#30343B" text-anchor="middle">S</text>
-<path d="M120,104 C 88,52 122,34 170,34 C 218,34 252,52 220,104" fill="none" stroke="#537DA6" stroke-width="1" marker-end="url(#ab)"/>
-<path d="M120,118 C 100,82 134,58 170,58 C 206,58 240,82 220,118" fill="none" stroke="#537DA6" stroke-width="1" marker-end="url(#ab)"/>
-<path d="M120,132 C 100,168 134,192 170,192 C 206,192 240,168 220,132" fill="none" stroke="#537DA6" stroke-width="1" marker-end="url(#ab)"/>
-<path d="M120,142 C 88,196 122,206 170,206 C 218,206 252,196 220,142" fill="none" stroke="#537DA6" stroke-width="1" marker-end="url(#ab)"/>
-<path d="M212,112 L128,112" fill="none" stroke="#A0A5AD" stroke-width="1" marker-end="url(#aa)"/>
-<path d="M212,138 L128,138" fill="none" stroke="#A0A5AD" stroke-width="1" marker-end="url(#aa)"/>
+
+<g id="closed-field-lines" stroke="#537DA6" stroke-width="1.4">
+<path d="M120,104 C82,104 78,35 170,35 C262,35 258,104 220,104 L120,104 Z"/>
+<path d="M160,35 L180,35" marker-end="url(#ab)"/>
+<path d="M120,112 C101,112 102,61 170,61 C238,61 239,112 220,112 L120,112 Z"/>
+<path d="M160,61 L180,61" marker-end="url(#ab)"/>
+<path d="M120,134 C101,134 102,184 170,184 C238,184 239,134 220,134 L120,134 Z"/>
+<path d="M160,184 L180,184" marker-end="url(#ab)"/>
+<path d="M120,142 C82,142 78,208 170,208 C262,208 258,142 220,142 L120,142 Z"/>
+<path d="M160,208 L180,208" marker-end="url(#ab)"/>
+<path d="M182,112 L158,112" marker-end="url(#ab)"/>
+<path d="M182,134 L158,134" marker-end="url(#ab)"/>
+</g>
 </g>
 </svg>

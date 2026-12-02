@@ -28,7 +28,9 @@
       <text x="150" y="207">v<tspan baseline-shift="sub" font-size="9">x</tspan></text>
       <text x="270" y="130">v<tspan baseline-shift="sub" font-size="9">y</tspan></text>
       <text x="94" y="180">θ</text>
-      <text x="34" y="206" fill="#A0A5AD">O</text>
+      <text x="34" y="206">O</text>
+      <text x="293" y="207" font-style="italic">x</text>
+      <text x="36" y="41" font-style="italic">y</text>
     </g>
   </g>
 </svg>

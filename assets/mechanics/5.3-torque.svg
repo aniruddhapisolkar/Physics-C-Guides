@@ -31,8 +31,8 @@
     <g id="labels" stroke="none">
       <text x="66" y="196">O</text>
       <text x="150" y="132" font-style="italic">r</text>
-      <text x="303" y="132" font-style="italic">F</text>
-      <text x="70" y="118" fill="#A0A5AD">r<tspan baseline-shift="sub" font-size="9">⊥</tspan></text>
+      <text x="302" y="118" font-style="italic">F</text>
+      <text x="71" y="122">r<tspan baseline-shift="sub" font-size="9">⊥</tspan></text>
     </g>
   </g>
 </svg>
