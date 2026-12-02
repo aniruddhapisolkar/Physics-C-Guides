@@ -70,3 +70,17 @@ Scope: all 72 topic files (41 Mechanics, 31 E&M), all 108 learning objectives, a
 - `python3 scripts/audit_check.py`: 0 errors, 0 warnings, 72/72 topic files, 41 SVGs.
 - Cross-subject duplicate-sentence scan: none.
 - Representative tasks from `internal/audit-tests.md` spot-checked against the text; required capabilities found (massive-pulley acceleration, rolling friction threshold, SHM from $U''$, vis-viva, ring-axis field maximum, spherical and cylindrical capacitance, LR and LC solutions, motional-emf terminal speed).
+
+## 2026-12-02 — Winter-break self-study revision
+
+Reviewed both textbooks and their figures. Revised wording in place and kept the original topic structure; in particular:
+
+| Location | Correction |
+| --- | --- |
+| Mechanics 1.2 and 2.10 | Distinguish scalar component equations from their vector forms, and distinguish the inward radial net force from the total force during nonuniform circular motion. |
+| Mechanics 6.4 and 7.3 | State when angular momentum about a projectile's launch point is conserved, and delay the leading velocity graph by a quarter period to align its phase with displacement. |
+| E&M 9.1 and 11.6 | Correct the signs of the work involved in separating charge pairs, and state the magnetic-flux condition for the basic loop rule. |
+| Compound circuit and motional emf figures | Remove a wire bypassing the resistor branch and make the sliding-rod current consistent with the field and motion. |
+| Other figures | Clarify axes, force directions, labels and field geometry, including rolling velocities, the SHM energy baseline, and the dipole equipotentials. Add descriptive Markdown alt text to the Mechanics images. |
+
+Preservation check against the original: 72 topic headings and paragraph counts, 1,159 math expressions (including 330 display blocks), all original link destinations, all 41 SVG files, and both coverage matrices retained. Incorrect statements and geometry were corrected in place. Repository audit: 0 errors and 0 warnings.

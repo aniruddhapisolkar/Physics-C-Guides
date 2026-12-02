@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="240" viewBox="0 0 340 240" role="img" aria-labelledby="t d">
   <title id="t">Free-body diagram of a block on an incline</title>
-  <desc id="d">A block on a frictionless-looking slope with weight acting vertically downward, normal force perpendicular to the surface, and static friction directed up the slope; the incline angle is marked.</desc>
+  <desc id="d">A block at rest on a rough incline with weight acting vertically downward, normal force perpendicular to the surface, and static friction directed up the slope; the incline angle is marked.</desc>
   <defs>
     <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#30343B"/></marker>
     <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#A0A5AD"/></marker>
@@ -18,8 +18,8 @@
     </g>
     <g id="forces" stroke="#30343B" stroke-width="2" fill="none">
       <line x1="175.5" y1="119.4" x2="175.5" y2="189.4" marker-end="url(#arrow)"/>
-      <line x1="175.5" y1="119.4" x2="144.5" y2="65.8" marker-end="url(#arrow)"/>
-      <line x1="175.5" y1="119.4" x2="225.7" y2="90.4" marker-end="url(#arrow)"/>
+      <line x1="175.5" y1="119.4" x2="145.19" y2="66.90" marker-end="url(#arrow)"/>
+      <line x1="175.5" y1="119.4" x2="205.81" y2="101.90" marker-end="url(#arrow)"/>
     </g>
     <g id="angle" stroke="#B29459" stroke-width="1.4" fill="none">
       <path d="M85,215 A45,45 0 0 0 79.0,192.5"/>
@@ -27,8 +27,8 @@
     <g id="labels" stroke="none">
       <text x="186" y="205">mg</text>
       <text x="130" y="56">N</text>
-      <text x="232" y="82">f<tspan baseline-shift="sub" font-size="9">s</tspan></text>
-      <text x="93" y="205">θ</text>
+      <text x="211" y="94">f<tspan baseline-shift="sub" font-size="9">s</tspan></text>
+      <text x="91" y="208">θ</text>
     </g>
   </g>
 </svg>

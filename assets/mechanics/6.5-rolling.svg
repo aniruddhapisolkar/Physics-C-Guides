@@ -19,21 +19,22 @@
       <line x1="150" y1="120" x2="150" y2="180"/>
     </g>
     <g id="vectors" stroke="#30343B" stroke-width="2" fill="none">
-      <line x1="150" y1="120" x2="258" y2="120" marker-end="url(#arrow)"/>
-      <line x1="150" y1="60" x2="220" y2="60" marker-end="url(#arrow)"/>
+      <line x1="150" y1="120" x2="220" y2="120" marker-end="url(#arrow)"/>
+      <line x1="150" y1="60" x2="290" y2="60" marker-end="url(#arrow)"/>
     </g>
     <g id="rotation" stroke="#8276A8" stroke-width="1.4" fill="none">
-      <path d="M150,82 A38,38 0 0 1 188,120" marker-end="url(#arrow-rot)"/>
+      <path d="M150,82 A38,38 0 0 1 184.71,104.52" marker-end="url(#arrow-rot)"/>
     </g>
     <g id="points">
+      <circle cx="150" cy="60" r="3.5" fill="#30343B"/>
       <circle cx="150" cy="120" r="3.5" fill="#30343B" stroke="none"/>
       <circle cx="150" cy="180" r="3.5" fill="#30343B" stroke="none"/>
     </g>
     <g id="labels" stroke="none">
-      <text x="246" y="140" font-style="italic">v</text>
-      <text x="170" y="50" font-style="italic">2v</text>
+      <text x="223" y="134" font-style="italic">v</text>
+      <text x="211" y="50" font-style="italic">2v</text>
       <text x="126" y="80" fill="#8276A8" font-style="italic">ω</text>
-      <text x="158" y="154" fill="#A0A5AD">R</text>
+      <text x="158" y="154" fill="#30343B">R</text>
       <text x="158" y="198">v = 0</text>
     </g>
   </g>

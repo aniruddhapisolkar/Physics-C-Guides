@@ -26,14 +26,16 @@
     </g>
     <g id="points">
       <circle cx="200" cy="210" r="3" fill="#648D79" stroke="none"/>
+      <circle cx="97.7" cy="95" r="2.7" fill="#30343B"/>
+      <circle cx="302.3" cy="95" r="2.7" fill="#30343B"/>
     </g>
     <g id="labels" stroke="none">
       <text x="50" y="48" font-style="italic">U</text>
       <text x="346" y="245" font-style="italic">x</text>
       <text x="314" y="90" fill="#B29459" font-style="italic">E</text>
-      <text x="90" y="248">x<tspan baseline-shift="sub" font-size="9">1</tspan></text>
-      <text x="296" y="248">x<tspan baseline-shift="sub" font-size="9">2</tspan></text>
-      <text x="202" y="248" fill="#648D79">x<tspan baseline-shift="sub" font-size="9">0</tspan></text>
+      <text x="97.7" y="248" text-anchor="middle">x<tspan baseline-shift="sub" font-size="9">1</tspan></text>
+      <text x="302.3" y="248" text-anchor="middle">x<tspan baseline-shift="sub" font-size="9">2</tspan></text>
+      <text x="200" y="248" text-anchor="middle" fill="#648D79">x<tspan baseline-shift="sub" font-size="9">0</tspan></text>
     </g>
   </g>
 </svg>
