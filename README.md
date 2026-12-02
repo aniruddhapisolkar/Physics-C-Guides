@@ -1,6 +1,19 @@
 # AP Physics C
 
-Two textbooks. One topic per page. Each page begins with the official topic name.
+These two calculus-based textbooks cover AP Physics C: Mechanics and AP Physics C: Electricity and Magnetism. There is one topic per page, and each page begins with the official topic name.
+
+## Winter-break study route
+
+Start with Mechanics, then move into Electricity and Magnetism. Reuse the same habits in both courses: choose a system, draw what matters, set a sign convention, and check the units and limiting cases of your result.
+
+| Block | Work through | Check that you can… |
+| --- | --- | --- |
+| 1 | Mechanics [Units 1–4](#mechanics): motion, forces, energy, and linear momentum | Read a motion graph, draw a free-body diagram, and decide whether forces, energy, or momentum give the simplest solution. |
+| 2 | Mechanics [Units 5–7](mechanics/5.1.md): rotation, orbits, and oscillations; then E&M [Units 8–9](#electricity-and-magnetism): electric fields and potential | Choose an axis for torque, connect an oscillator's motion and energy, and distinguish electric field from electric potential. |
+| 3 | E&M [Units 10–13](electromagnetism/10.1.md): conductors, capacitors, circuits, magnetism, and induction | Trace a circuit with signs, predict a magnetic-force direction, and use the change in flux to determine the direction of an induced current. |
+
+Use the blocks as a sequence rather than a fixed daily quota. Give longer units more than one session, and leave time at the end of each block for problems without notes. For each topic, sketch the setup or interpret the figure before looking at the equations. Try one problem, then log where you got stuck: the model, the sign convention, the calculus, or the algebra. Retry that step the next day before moving on.
+
 
 ## Mechanics
 
