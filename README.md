@@ -2,6 +2,13 @@
 
 Two textbooks. One topic per page. Each page begins with the official topic name.
 
+## Download the complete guides
+
+- [AP Physics C: Mechanics — complete guide (PDF)](pdf/ap-physics-c-mechanics-guide.pdf)
+- [AP Physics C: Electricity and Magnetism — complete guide (PDF)](pdf/ap-physics-c-em-guide.pdf)
+
+Each PDF contains the full textbook in reading order with every figure embedded, a linked table of contents, and bookmarks for each unit and topic.
+
 ## Mechanics
 
 **1. Kinematics**
